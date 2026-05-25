@@ -24,7 +24,6 @@
     "build": "tsc",
     "test": "vitest run --passWithNoTests",
     "lint": "tsc --noEmit",
-    "prepare": "pnpm run build",
     "prepack": "pnpm run build",
     "pack:dry-run": "pnpm pack --dry-run"
   },
